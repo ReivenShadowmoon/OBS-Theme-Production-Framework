@@ -1,0 +1,19 @@
+# Local/private configuration (not a substitute for a privacy audit)
+.env
+.env.*
+!.env.example
+*.private.json
+*.private.env
+widget_urls.local*
+private/
+secrets/
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Private URL configurations and generated collections
+streamelements-urls.txt
+*-Private-URLs.txt
+*-Runtime.json
+*-Import.json

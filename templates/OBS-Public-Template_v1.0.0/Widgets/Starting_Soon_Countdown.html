@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Starting Soon Countdown</title><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}body{display:grid;place-items:center;color:#E5EAF0;font-family:Inter,sans-serif;font-weight:500;font-size:120px;font-variant-numeric:tabular-nums} </style><div id="timer">05:00</div><script>
+const duration=300000;
+const formatRemaining=(elapsed)=>{const s=Math.max(0,Math.ceil((duration-elapsed)/1000));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+let start=performance.now();
+function reset(){start=performance.now();render();}
+function render(){document.getElementById('timer').textContent=formatRemaining(performance.now()-start);}
+window.addEventListener('obsSourceActiveChanged',e=>{if(e.detail.active)reset();});
+render();setInterval(render,100);
+</script></html>

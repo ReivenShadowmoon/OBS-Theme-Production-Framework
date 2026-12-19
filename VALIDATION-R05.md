@@ -1,0 +1,5 @@
+# R05 validation (private review; publication not authorized)
+
+Owner-reported R04 runtime results, December 14, 2026: Linux CachyOS / OBS 33.0.3 and macOS Golden Gate 27.2.1 / OBS 33.0.3 / Apple Silicon (version as supplied): R01–R17 all PASS on each platform. No independent evidence or tested archive digest supplied. Windows R01–R17 untested. R05 adds Windows scripts only; existing collections, media and Python script are byte-identical. PowerShell executable unavailable in build environment; no execution or parser validation claimed. Windows source identifiers and release compatibility decision remain outstanding. Gate 3 and Gate 4 pending.
+
+Before Windows acceptance: verify package hashes, run launcher on Windows PowerShell 5.1, test paths with spaces and Unicode, missing assets, missing/invalid/duplicate URLs, required URLs, existing output refusal, JSON parity against Python, and all 17 OBS runtime tests. Keep generated JSON private. No automatic checksum verification is implemented in the launcher.

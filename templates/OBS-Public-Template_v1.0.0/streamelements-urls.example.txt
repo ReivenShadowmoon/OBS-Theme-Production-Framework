@@ -1,0 +1,14 @@
+# StreamElements URLs
+# Copy to streamelements-urls.txt in a private configuration directory outside the repository; keep private.
+# General alerts exclude Cheers and Raids.
+ALERTS=
+CHEER_ALERTS=
+RAID_ALERTS=
+
+# Live Twitch chat
+CHAT=
+
+# Persistent Activity Assembly displays
+RECENT_FOLLOWER=
+RECENT_SUBSCRIBER=
+RECENT_TIPS=
